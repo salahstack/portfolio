@@ -42,7 +42,7 @@ useEffect(() => {
 
           <h2 className="headline-1 max-w-[15ch] sm:max-w-[20ch] lg:max-w-[15ch] mt-5 mb-8 lg:mb-10">Building Scalable Modern Websites for the Future</h2>
           <div className="flex items-center gap-3">
-            <ButtonPrimary label="Download CV" href='/salaheddine-mjydila-cv.pdf' icon="download" download='salaheddinemjydila-cv.pdf' />
+            <ButtonPrimary label="Download CV" href='/CV_Salaheddine_Mjydila_Full_Stack_Developer.pdf' icon="download" download='CV_Salaheddine_Mjydila_Full_Stack_Developer.pdf' />
 
             <ButtonOutline href='#about' label="Scroll down" icon='arrow_downward' />
           </div>
