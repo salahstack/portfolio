@@ -5,11 +5,6 @@
 import SkillCard from './SkillCard';
 
 const skillItems = [
-  // {
-  //   imgSrc: '/images/figma.svg',
-  //   label: 'Figma',
-  //   desc: 'Design tool'
-  // },
   {
     imgSrc: '/images/css3.svg',
     label: 'CSS',
@@ -35,21 +30,7 @@ const skillItems = [
     label: 'Mysql',
     desc: 'Database',
   },
-  // {
-  //   imgSrc: '/images/nodejs.svg',
-  //   label: 'NodeJS',
-  //   desc: 'Web Server'
-  // },
-  // {
-  //   imgSrc: '/images/expressjs.svg',
-  //   label: 'ExpressJS',
-  //   desc: 'Node Framework'
-  // },
-  {
-    imgSrc: '/images/mongodb.svg',
-    label: 'MongoDB',
-    desc: 'Database',
-  },
+
   {
     imgSrc: '/images/react.svg',
     label: 'React',
