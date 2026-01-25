@@ -1,6 +1,6 @@
 const socialLinks = [
   {
-    href: 'https://www.github.com/salah-stack',
+    href: 'https://www.github.com/salahstack',
     icon: (
       <svg
         width='24'
